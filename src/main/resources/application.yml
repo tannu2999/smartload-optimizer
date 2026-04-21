@@ -1,0 +1,27 @@
+server:
+  port: 8080
+  tomcat:
+    max-http-form-post-size: 1MB
+spring:
+  application:
+    name: smartload-optimizer
+  mvc:
+    throw-exception-if-no-handler-found: true
+  web:
+    resources:
+      add-mappings: false
+  servlet:
+    multipart:
+      max-request-size: 1MB
+      max-file-size: 1MB
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: always
+logging:
+  level:
+    root: INFO
